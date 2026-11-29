@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+*.tar.gz
+draw_saturday.py
+patch_28nov.py
+news-image-20261128-kit/
